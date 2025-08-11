@@ -1,0 +1,14 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 15px;
+    font-family: 'Inter', sans-serif;
+    background-color: rgb(112, 110, 110);
+    color: white;
+}
+
+.punchline {
+    font-weight: 250;
+}
